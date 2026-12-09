@@ -6,9 +6,9 @@
 
 A program that writes one line to `/output/entry.txt`: the sharpest one-line git commit message for a Friday 5 PM production hotfix. Entry for the make.fun bounty "Friday 5 PM Hotfix: the sharpest one-line commit message".
 
-> fix: Friday 5pm deploy broke checkout; reverted, checkout restored
+> fix: Friday 5pm deploy killed checkout; reverted, checkout back live
 
-Character count: 66. One line, no exclamation mark, no ticket noise.
+Character count: 68. One line, no exclamation mark, no ticket noise.
 
 ## Run it
 
